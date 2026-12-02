@@ -3,9 +3,9 @@
 class Regent < Formula
   desc "Disposable Linux and macOS machines on your Mac, for you and your coding agents"
   homepage "https://regent.c4n.dev"
-  url "https://github.com/frkcn/regent/releases/download/v0.1.0/regent-0.1.0-darwin-arm64.tar.gz"
-  version "0.1.0"
-  sha256 "67ea6c9b96191e944242a4ffbf69ff877dbad660661c741ed778ce5b30d86a76"
+  url "https://github.com/frkcn/regent/releases/download/v0.2.0/regent-0.2.0-darwin-arm64.tar.gz"
+  version "0.2.0"
+  sha256 "71c4f5c7d07c184fe1699ab2212848dd0babbbe52d6d87f76cc659f01e594d47"
   license "Apache-2.0"
 
   depends_on arch: :arm64
