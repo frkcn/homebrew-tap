@@ -4,9 +4,9 @@ class TerminalApp < Formula
   desc "Run native macOS apps inside a terminal pane (Rex, Ghostty, kitty)"
   homepage "https://github.com/frkcn/terminal-app"
   license "MIT"
-  url "https://github.com/frkcn/terminal-app/releases/download/v0.1.0-rc.4/terminal-app-darwin-universal.tar.gz"
-  version "0.1.0-rc.4"
-  sha256 "95f71afa5fe3e037cb13bd049fe2cd0b519461afdd388d18598af9fe0d03a0aa"
+  url "https://github.com/frkcn/terminal-app/releases/download/v0.1.0-rc.5/terminal-app-darwin-universal.tar.gz"
+  version "0.1.0-rc.5"
+  sha256 "c3afe7732f7a832033bf2f0ad3416cca27944ff5b2a1f4db76a78832b1aa76d1"
 
   depends_on macos: :sequoia
 
